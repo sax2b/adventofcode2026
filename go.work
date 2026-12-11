@@ -1,0 +1,7 @@
+go 1.25.7
+
+use (
+	./day1_part1
+	./day1_part2
+	./utils
+)
